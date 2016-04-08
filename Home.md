@@ -1,0 +1,2 @@
+
+Aby zasubskrybować listę KAD <a href="abp:subscribe?location=https%3A%2F%2Fraw.githubusercontent.com%2Fazet12%2FKAD%2Fmaster%2FKAD.txt&amp;title=KAD%20PL%20-%20Przekrety">kliknij tutaj</a>. [kliknij tutaj](abp:subscribe?location=https%3A%2F%2Fraw.githubusercontent.com%2Fazet12%2FKAD%2Fmaster%2FKAD.txt&amp;title=KAD%20PL%20-%20Przekrety)
