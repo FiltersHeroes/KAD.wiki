@@ -1,3 +1,3 @@
-Instalacja jest prosta, taka sama jak z innymi filtrami.
 
-[Kliknij tutaj](https://kadpl.wordpress.com/) po więcej informacji
+Instalacja automatyczna: [kliknij tutaj](http://azet12.github.io/KAD/).
+Instalacja manualna: [kliknij tutaj](http://azet12.github.io/KAD/man.html).
