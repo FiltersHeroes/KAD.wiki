@@ -8,4 +8,4 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalacj
 
  `https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt`
 
-4. Kliknij "Zastosuj" a nastepnie "Zastosuj zmiany" w prawym gornym rogu. Gotowe, kliknij tutaj aby sprawdzić czy instalacja się powiodła.
+4. Kliknij "Zastosuj" a nastepnie "Zastosuj zmiany" w prawym gornym rogu. Gotowe, teraz kiedy KAD wykryje niebezpieczną stronę, to ją zablokuje.
