@@ -1,13 +1,38 @@
-Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalację według poniższych instrukcji.
+# Instalacja prosta: [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtr KAD.
 
-1. Wejdź w ustawienia wtyczki ![](https://raw.githubusercontent.com/gorhill/uBlock/master/platform/chromium/img/browsericons/icon19.png)uBlock Origin - najpierw kliknij na jego ikonę (zwykle jest obok paska adresu), a następnie trzy zębatki pod dużym przyciskiem power.
+KAD jest filtrem stworzonym dla rozszerzenia uBlock Origin i nie będzie działać bez niego. 
+_[Kliknij tutaj](https://azet12.github.io/KAD/), aby pobrać uBlock Origin._
 
-2. Otwórz zakładkę "Zewnętrzne filtry".
+[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt&title=KAD%20-%20Przekręty
 
-3. Zjedź na sam dół strony i wklej w pole tekstowe:
+***
 
+
+Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalację manualną według poniższych instrukcji.
+
+**1. Wejdź w ustawienia wtyczki uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).**
+
+![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/1.png)
+
+**2. Kliknij trzy suwaki pod dużym przyciskiem power.**
+
+![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/2.png)
+
+**3. Otwórz zakładkę "Listy filtrów".**
+
+![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/3.png)
+
+**4. Zjedź na sam dół strony i zaznacz "Importuj...".**
+
+![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/4.png)
+
+**5. Wklej w pole tekstowe**
  `https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt`
 
-4. Kliknij "Zastosuj zmiany" w prawym górnym rogu.
+![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/5.PNG)
+
+**6. Kliknij "Zastosuj zmiany" w prawym górnym rogu.**
+
+![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/6.png)
 
 Gotowe. Kiedy KAD wykryje niebezpieczną stronę, zablokuje ją.
