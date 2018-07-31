@@ -5,7 +5,7 @@ Podstawowe informacje o filtrze:
 
 ***
 
-### Wystarczy, [że wejdziesz na tę stronę](https://azet12.github.io/KAD) i klikniesz przycisk "Zasubskrybuj listę KAD" i potwierdzisz to przyciskiem OK.
-**Uwaga:** Wymagana jest jedna z następujących wtyczek: Adblock, Adblock Plus lub uBlock Origin. 
+### Wystarczy, [że wejdziesz na tę stronę](https://azet12.github.io/KAD) i zainstalujesz filtr w dwóch krokach.
+
 ***
 Linki dodatkowe: [Zgłoś stronę](https://azet12.github.io/KAD/informacje.html) * [Instrukcje](https://github.com/azet12/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
