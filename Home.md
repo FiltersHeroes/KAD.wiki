@@ -5,7 +5,7 @@ Podstawowe informacje o filtrze:
 
 ***
 
-### Wystarczy, [że wejdziesz na tę stronę](https://azet12.github.io/KAD) i zainstalujesz filtr w dwóch krokach.
+### Wystarczy, [że wejdziesz na tę stronę](https://kadantiscam.netlify.com/) i zainstalujesz filtr w dwóch krokach.
 
 ***
-Linki dodatkowe: [Zgłoś stronę](https://azet12.github.io/KAD/informacje.html) * [Instrukcje](https://github.com/azet12/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
+Linki dodatkowe: [Zgłoś stronę](https://kadantiscam.netlify.com/#contact) * [Instrukcje](https://github.com/azet12/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
