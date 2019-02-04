@@ -1,7 +1,7 @@
 # Instalacja prosta: [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtr KAD.
 
-KAD jest filtrem stworzonym dla rozszerzenia uBlock Origin i nie będzie działać bez niego. 
-_[Kliknij tutaj](https://azet12.github.io/KAD/), aby pobrać uBlock Origin._
+KAD jest filtrem stworzonym dla rozszerzenia uBlock Origin i AdGuard i nie będzie działać poprawnie jeśli nie masz żadnego z nich. 
+_[Kliknij tutaj](https://kadantiscam.netlify.com/), aby pobrać uBlock Origin._
 
 [KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt&title=KAD%20-%20Przekręty
 
