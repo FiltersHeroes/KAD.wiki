@@ -3,7 +3,7 @@
 KAD jest filtrem stworzonym dla rozszerzenia uBlock Origin i AdGuard i nie będzie działać poprawnie jeśli nie masz żadnego z nich. 
 _[Kliknij tutaj](https://kadantiscam.netlify.com/), aby pobrać uBlock Origin._
 
-[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt&title=KAD%20-%20Przekręty
+[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt&title=KAD%20-%20Przekręty
 
 ***
 
@@ -27,7 +27,7 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalacj
 ![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/4.png)
 
 **5. Wklej w pole tekstowe**
- `https://raw.githubusercontent.com/azet12/KAD/master/KAD.txt`
+ `https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt`
 
 ![](https://raw.githubusercontent.com/azet12/KAD/gh-pages/assets/images/5.PNG)
 
