@@ -1,0 +1,1 @@
+Polski filtr do uBlocka Origin i AdGuarda, blokujący strony typu przekręt.
