@@ -27,7 +27,10 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalacj
 ![](https://raw.githubusercontent.com/PolishFiltersTeam/KAD/gh-pages/assets/wiki/4.png)
 
 **5. Wklej w pole tekstowe**
- `https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt`
+
+  ```
+  https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt
+  ```
 
 ![](https://raw.githubusercontent.com/PolishFiltersTeam/KAD/gh-pages/assets/wiki/5.png)
 
