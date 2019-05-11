@@ -8,4 +8,6 @@ Podstawowe informacje o filtrze:
 ### Wystarczy, [że wejdziesz na tę stronę](https://kadantiscam.netlify.com/) i zainstalujesz filtr w dwóch krokach.
 
 ***
-Linki dodatkowe: [Zgłoś stronę](https://kadantiscam.netlify.com/#contact) ● [Instrukcje](https://github.com/azet12/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
+Dodatkowe linki: 
+* [Zgłoś stronę](https://kadantiscam.netlify.com/#contact) 
+* [Instrukcje](https://github.com/azet12/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
