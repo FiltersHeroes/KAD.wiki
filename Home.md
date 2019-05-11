@@ -10,4 +10,4 @@ Podstawowe informacje o filtrze:
 ***
 Dodatkowe linki: 
 * [Zgłoś stronę](https://kadantiscam.netlify.com/#contact) 
-* [Instrukcje](https://github.com/azet12/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
+* [Instrukcje](https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna) (w przypadku problemów z instalacją)
