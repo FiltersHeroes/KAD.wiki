@@ -19,4 +19,4 @@
 
 _Powyższe punkty są fundamentem filtra i nie podlegają dyskusji zmiany._
 
-Jeśli uważasz, że strona została dodana do listy bezpodstawnie, zgłoś reklamację na e-mail dostępny na [stronie KAD](https://kadantiscam.netlify.com/#contact) lub otwierając zgłoszenie na [githubie](https://github.com/PolishFiltersTeam/KAD/issues/new). Jeśli reklamacja będzie słuszna, strona zostanie usunięta z listy KAD w najbliższej aktualizacji. Czas zastosowania tych zmian dla wszystkich użytkowników filtra może być różny – jest to cecha działania aktualizacji w ich oprogramowaniu blokującym i autor i współtwórcy nie mają na to wpływu.
+Jeśli uważasz, że strona została dodana do listy bezpodstawnie, zgłoś reklamację na e-mail dostępny na [stronie KAD](https://kadantiscam.netlify.com/#contact) lub otwierając zgłoszenie na [githubie](https://github.com/PolishFiltersTeam/KAD/issues/new). Jeśli reklamacja będzie słuszna, strona zostanie usunięta z listy KAD w najbliższej aktualizacji. Czas zastosowania tych zmian dla wszystkich użytkowników filtra może być różny – jest to cecha działania aktualizacji w ich oprogramowaniu blokującym i autor, i współtwórcy nie mają na to wpływu.
