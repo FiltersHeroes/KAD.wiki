@@ -1,11 +1,11 @@
-Podstawowe informacje o filtrze:
-* KAD jest filtrem blokującym najróżniejsze strony, które wyłudzają pieniądze lub spamują w Twoim imieniu na Facebooku.
-* Został stworzony specjalnie dla mniej zaawansowanych użytkowników Internetu, aby ochronić ich przed oszustwami. 
-* Instalacja jest prosta, darmowa i trwa kilka sekund.
+Podstawowe informacje o filtrach
+* KAD to filtry blokujące najróżniejsze strony, które wyłudzają pieniądze lub spamują w Twoim imieniu na Facebooku.
+* Zostały stworzone specjalnie dla mniej zaawansowanych użytkowników Internetu, aby ochronić ich przed oszustwami. 
+* Ich instalacja jest prosta, darmowa i trwa kilka sekund.
 
 ***
 
-### Wystarczy, [że wejdziesz na tę stronę](https://kadantiscam.netlify.com/) i zainstalujesz filtr w dwóch krokach.
+### Wystarczy, [że wejdziesz na tę stronę](https://kadantiscam.netlify.com/) i zainstalujesz filtry w dwóch krokach.
 
 ***
 Dodatkowe linki: 
