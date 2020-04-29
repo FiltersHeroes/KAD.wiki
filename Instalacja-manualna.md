@@ -1,4 +1,4 @@
-# Instalacja prosta: [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtr KAD.
+# Instalacja prosta: [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
 KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
 _[Kliknij tutaj](https://kadantiscam.netlify.app/), aby pobrać uBlock Origin._
@@ -44,4 +44,4 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalacj
 ![](https://raw.githubusercontent.com/PolishFiltersTeam/KAD/gh-pages/assets/wiki/6.png)|
 --- |
 
-Gotowe. Kiedy KAD wykryje niebezpieczną stronę, zablokuje ją.
+Gotowe. Kiedy filtry KAD wykryją niebezpieczną stronę, to zostanie ona zablokowana.
