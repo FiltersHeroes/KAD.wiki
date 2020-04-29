@@ -1,1 +1,1 @@
-Polskie filtry do uBlocka Origin i AdGuarda, chroniące przed różnego rodzaju przekrętami i oszustwami.
+© 2020 Polish Filters Team
