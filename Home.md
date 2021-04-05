@@ -5,7 +5,7 @@ Podstawowe informacje o filtrach
 
 ***
 
-### Wystarczy, [że wejdziesz na tę stronę](https://kadantiscam.netlify.com/) i zainstalujesz filtry w dwóch krokach lub klikając w [Subskrybuj](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt&title=KAD%20-%20Przekr%C4%99ty)..
+### Wystarczy, [że wejdziesz na tę stronę](https://kadantiscam.netlify.com/) i zainstalujesz filtry w dwóch krokach lub klikając w [Subskrybuj](https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt&title=KAD%20-%20Przekr%C4%99ty).
 
 ***
 Dodatkowe linki: 
