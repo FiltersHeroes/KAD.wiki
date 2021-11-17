@@ -12,6 +12,7 @@ Wystarczy, [że wejdziesz na tę stronę](https://majkiit.github.io/polish-ads-f
 
 ---
 
-Dodatkowe linki: 
+### Dodatkowe linki:
+
 * [Zgłoś stronę](https://kadantiscam.netlify.com/#contact "https://kadantiscam.netlify.com/#contact") 
-* [Instrukcje](https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna "https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna") (w przypadku problemów z instalacją)
+* [Instrukcja instalacji manualnej](https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna "https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna") (w przypadku problemów z instalacją po przez kliknięcie w link)
