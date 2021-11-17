@@ -1,4 +1,4 @@
-### Instalacja prosta:
+### Zalecana Instalacja prosta w uBlock Origin:
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
