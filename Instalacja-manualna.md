@@ -1,12 +1,17 @@
-# Instalacja prosta: [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
+### Instalacja prosta:
+
+[kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
+
+---
 
 KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
-_[Kliknij tutaj](https://kadantiscam.netlify.app/), aby pobrać uBlock Origin._
+_[Kliknij tutaj](https://kadantiscam.netlify.app/ "https://kadantiscam.netlify.app/"), aby pobrać uBlock Origin lub [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html")._
 
-[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt&title=KAD%20-%20Przekręty
+[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
 
-***
+---
 
+### Instalacja manualna w uBlock Origin:
 
 Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalację manualną według poniższych instrukcji.
 
@@ -34,7 +39,7 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD nie działa, wykonaj instalacj
 **5. Wklej w pole tekstowe**
 
   ```
-  https://raw.githubusercontent.com/PolishFiltersTeam/KAD/master/KAD.txt
+  https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt
   ```
 
 ![pole tekstowe](https://user-images.githubusercontent.com/35370833/104133023-46e17780-5381-11eb-9602-a7473f6755cd.png) |
