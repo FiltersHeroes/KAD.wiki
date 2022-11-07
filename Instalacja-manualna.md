@@ -20,9 +20,10 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wyko
 
 * Dla uBo 1.42.0+ wystarczy na linku wiki kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów" i w nowym oknie zatwierdzić subskrybuje.
 
-* Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowsze.
+* Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
 
-* <dl><dt>W przypadku starszych wersji sprawdzi się następującą metoda (lub zawiedzie metoda z menu kontekstowym):</dt><dd> 
+
+<dl><dt>W przypadku starszych wersji sprawdzi się następującą metoda (lub zawiedzie metoda z menu kontekstowym):</dt><dd> 
 
 1. **Wejdź w ustawienia rozszerzenia uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).**
 
