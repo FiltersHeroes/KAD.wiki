@@ -23,7 +23,7 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wyko
 * Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
 
 
-<dl><dt>W przypadku starszych wersji sprawdzi się następującą metoda (lub zawiedzie metoda z menu kontekstowym):</dt><dd> 
+<dl><dt>W przypadku starszych wersji (lub zawiedzie metoda z menu kontekstowym) sprawdzi się następującą metoda:</dt><dd> 
 
 1. **Wejdź w ustawienia rozszerzenia uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).**
 
