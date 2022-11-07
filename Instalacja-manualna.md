@@ -18,7 +18,7 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą dz
 
 Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
 
-* Dla uBo 1.42.0+ wystarczy na linku wiki kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów" i w nowym oknie zatwierdzić subskrybuje.
+* Dla uBo 1.42.0+ wystarczy na linku wiki kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów", i w nowym oknie zatwierdzić subskrybuje.
 
 * Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
 
