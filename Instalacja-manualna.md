@@ -7,7 +7,7 @@ _W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sk
 
 KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
 
-* bezpłatny [uBlock Origin](//kadantiscam.netlify.app "4 akapit od góry")
+* bezpłatny [uBlock Origin],(//kadantiscam.netlify.app "4 akapit od góry")
 * bezpłatny [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
 
 [KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
@@ -18,7 +18,7 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą dz
 
 Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
 
-<ol><li> Dla uBo 1.42.0+ wystarczy na linku wiki kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów" i w nowym oknie zatwierdzić subskrybuje.
+<ul><li> Dla uBo 1.42.0+ wystarczy na linku wiki kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów" i w nowym oknie zatwierdzić subskrybuje.
 
 <li> Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowsze.
 
@@ -59,6 +59,6 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wyko
    ![zastosuj zmiany](https://user-images.githubusercontent.com/35370833/104133043-624c8280-5381-11eb-97d5-bcf83340e2e9.png)|
    --- |
 
-</ol>
+</ul>
 
 Gotowe. Kiedy filtry KAD wykryją niebezpieczną stronę, to zostanie ona zablokowana.
