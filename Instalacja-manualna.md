@@ -24,7 +24,7 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wyko
 
 * <dl><dt>W przypadku starszych wersji sprawdzi się następującą metoda (lub zawiedzie metoda z menu kontekstowym):</dt><dd> 
 
-1. **"Wejdź w ustawienia rozszerzenia uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).**
+1. **Wejdź w ustawienia rozszerzenia uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).**
 
    ![ikona uBO](https://user-images.githubusercontent.com/35370833/104132913-86f42a80-5380-11eb-947f-db24db577dbb.png) |
    --- |
