@@ -52,4 +52,4 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wy
 
 </dd></dl>
 
-Gotowe. Kiedy filtry KAD wykryją niebezpieczną stronę, to zostanie ona zablokowana.
+Gotowe. Kiedy AdGuard lub uBo wykryją dopasowanie z filtrami KAD (np. niebezpieczną stronę), to zostanie ona zablokowana.
