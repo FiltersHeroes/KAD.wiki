@@ -17,7 +17,7 @@ W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sek
 
 ---
 
-### Instalacja manualna w uBlock Origin:
+### Instalacja manualna w uBlock Origin  ![](https://avatars.githubusercontent.com/u/18120975?s=28):
 
 
 
