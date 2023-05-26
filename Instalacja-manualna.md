@@ -16,35 +16,29 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą dz
 
 ### Instalacja manualna w uBlock Origin:
 
-Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
+Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
 
-* Dla uBo 1.42.0+ wystarczy na linku wiki kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów", i w nowym oknie zatwierdzić subskrybuje.
+* Dla uBo 1.42.0+ wystarczy na linku prostej instalacji "wiki" kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów", i w nowym oknie zatwierdzić subskrybuje.
 
 * Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
 
 
-<dl><dt>W przypadku starszych wersji (lub zawiedzie metoda z menu kontekstowym) sprawdzi się następującą metoda:</dt><dd> 
+<dl><dt>W przypadku starszych wersji (lub gdy zawiedzie metoda z menu kontekstowym) sprawdzi się następujące rozwiązanie:</dt><dd> 
 
-1. **Wejdź w ustawienia rozszerzenia uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).**
+1. **Wejdź** w ustawienia rozszerzenia uBlock Origin - kliknij na jego ikonę (zwykle jest na prawo od paska adresu).
 
    ![ikona uBO](https://user-images.githubusercontent.com/35370833/104132913-86f42a80-5380-11eb-947f-db24db577dbb.png) |
    --- |
 
-2. **Kliknij trzy zębatki pod dużym przyciskiem power/zasilania.**
-
+2. **Kliknij** ikonę trzech zębatek pod dużym przyciskiem power/zasilania.
 
    ![otwieranie ustawień](https://user-images.githubusercontent.com/35370833/104132966-fd912800-5380-11eb-8183-7aeb124d49fb.png) |
    --- |
 
-3. **Otwórz zakładkę "Listy filtrów".**
+3. Otwórz zakładkę **"Listy filtrów"**.
 
-   ![Listy filtrów](https://user-images.githubusercontent.com/35370833/104132996-1b5e8d00-5381-11eb-98e1-44a087383c4c.png) |
-   --- |
 
-4. **Zjedź na sam dół strony i zaznacz "Importuj...".**
-
-   ![importuj](https://user-images.githubusercontent.com/35370833/104133008-2fa28a00-5381-11eb-8dd9-0f126fc5241e.png) |
-   --- |
+4. **Zjedź** na sam dół strony i zaznacz **"Importuj..."**.
 
 5. **Wklej w pole tekstowe**
 
@@ -52,13 +46,9 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD lub tej wiki nie działa, wyko
    https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt
    ```
 
-   ![pole tekstowe](https://user-images.githubusercontent.com/35370833/104133023-46e17780-5381-11eb-9602-a7473f6755cd.png) |
-   --- |
+6. Kliknij **"Zastosuj zmiany"** w prawym\* lub lewym górnym rogu.
 
-6. **Kliknij "Zastosuj zmiany" w prawym górnym rogu.**
-
-   ![zastosuj zmiany](https://user-images.githubusercontent.com/35370833/104133043-624c8280-5381-11eb-97d5-bcf83340e2e9.png)|
-   --- |
+     _\* - w starszym uBo przycisk był na prawo i pozostał tam tylko dla alfabetów pisanych od prawej do lewej (np. arabski, perski, hebrajski)_
 
 </dd></dl>
 
