@@ -1,8 +1,10 @@
-### Zalecana instalacja prosta w uBlock Origin:
+### Zalecana instalacja prosta w uBlock Origin ![](https://avatars.githubusercontent.com/u/18120975?s=24):
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
-_W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w skecji "filtry"._
+### Zalecana instalacja prosta w AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=24):
+
+W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.
 
 
 KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
@@ -18,9 +20,9 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą dz
 
 Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
 
-* Dla uBo 1.42.0+ wystarczy na linku prostej instalacji "wiki" kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ "Subskrybuj listę filtrów", i w nowym oknie zatwierdzić subskrybuje.
+* Dla uBo 1.42.0+ wystarczy na linku prostej instalacji "wiki" kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ “”Subskrybuj listę filtrów”, i w nowym oknie zatwierdzić subskrybuje.
 
-* Na dedykowanej stronie KAD można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
+* Na dedykowanej stronie KAD-a można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
 
 
 <dl><dt>W przypadku starszych wersji (lub gdy zawiedzie metoda z menu kontekstowym) sprawdzi się następujące rozwiązanie:</dt><dd> 
@@ -35,12 +37,12 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wy
    ![otwieranie ustawień](https://user-images.githubusercontent.com/35370833/104132966-fd912800-5380-11eb-8183-7aeb124d49fb.png) |
    --- |
 
-3. Otwórz zakładkę **"Listy filtrów"**.
+3. Otwórz zakładkę **“Listy filtrów”**.
 
 
-4. **Zjedź** na sam dół strony i zaznacz **"Importuj..."**.
+4. **Zjedź** na sam dół strony i zaznacz/rozwiń **“Importuj...”**.
 
-5. **Wklej w pole tekstowe**:
+5. **Wklej** do pola tekstoweowego:
 
    ```
    https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt
@@ -52,4 +54,6 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wy
 
 </dd></dl>
 
-Gotowe. Kiedy AdGuard lub uBo wykryją dopasowanie z filtrami KAD (np. niebezpieczną stronę), to zostanie ona zablokowana.
+Gotowe. 
+
+Kiedy AdGuard lub uBo wykryją dopasowanie z filtrami KAD (np. niebezpieczną stronę), to zostanie ona zablokowana.
