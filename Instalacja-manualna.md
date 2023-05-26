@@ -1,3 +1,12 @@
+KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
+
+* bezpłatny [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
+* bezpłatny [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
+
+[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
+
+---
+
 ### Zalecana instalacja prosta w uBlock Origin ![](https://avatars.githubusercontent.com/u/18120975?s=24):
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
@@ -5,14 +14,6 @@
 ### Zalecana instalacja prosta w AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=24):
 
 W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.
-
-
-KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
-
-* bezpłatny [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
-* bezpłatny [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
-
-[KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
 
 ---
 
