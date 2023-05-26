@@ -40,7 +40,7 @@ Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wy
 
 4. **Zjedź** na sam dół strony i zaznacz **"Importuj..."**.
 
-5. **Wklej w pole tekstowe**
+5. **Wklej w pole tekstowe**:
 
    ```
    https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt
