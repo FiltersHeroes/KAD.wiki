@@ -1,4 +1,4 @@
-KAD to filtry stworzone dla rozszerzenia uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="15"> i AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=16) (jak i ich aplikacji) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
+KAD to filtry stworzone dla rozszerzenia uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="16"> i AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=16) (jak i ich aplikacji) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
 
 * bezpłatny dodatek [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
 * bezpłatny dodatek [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
@@ -62,4 +62,4 @@ _Starsza i sprawdzona metoda:_
 
 Gotowe. 
 
-Kiedy AdGuard lub uBo wykryją dopasowanie z filtrami KAD (np. niebezpieczną stronę), to zostanie ona zablokowana.
+Kiedy AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=16) lub uBo <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="16"> wykryją dopasowanie z filtrami KAD (np. niebezpieczną stronę), to zostanie ona zablokowana.
