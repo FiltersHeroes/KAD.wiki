@@ -1,4 +1,4 @@
-KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard (jak i ich aplikacji) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
+KAD to filtry stworzone dla rozszerzenia uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="15"> i AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=16) (jak i ich aplikacji) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
 
 * bezpłatny dodatek [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
 * bezpłatny dodatek [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
@@ -7,7 +7,7 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin i AdGuard (jak i ich apli
 
 ---
 
-### Zalecana instalacja prosta w uBlock Origin ![](https://avatars.githubusercontent.com/u/18120975?s=24):
+### Zalecana instalacja prosta w uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="24" height="24">:
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
@@ -17,7 +17,7 @@ W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sek
 
 ---
 
-### Instalacja manualna w uBlock Origin  ![](https://avatars.githubusercontent.com/u/18120975?s=28):
+### Instalacja manualna w uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="24" height="24">:
 
 
 
