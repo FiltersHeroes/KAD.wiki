@@ -19,12 +19,17 @@ W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sek
 
 ### Instalacja manualna w uBlock Origin:
 
+
+
 Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
 
-* Dla uBo 1.42.0+ wystarczy na linku prostej instalacji "wiki" kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać "uBlock Origin" ➡️ “”Subskrybuj listę filtrów”, i w nowym oknie zatwierdzić subskrybuje.
+_Nowa metoda:_
+
+* Dla uBo 1.42.0+ wystarczy na linku prostej instalacji z “wiki” kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać “uBlock Origin” ➡️ “Subskrybuj listę filtrów”, i w nowym oknie zatwierdzić subskrybuje.
 
 * Na dedykowanej stronie KAD-a można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
 
+_Starsza i sprawdzona metoda:_
 
 <dl><dt>W przypadku starszych wersji (lub gdy zawiedzie metoda z menu kontekstowym) sprawdzi się następujące rozwiązanie:</dt><dd> 
 
