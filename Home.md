@@ -17,6 +17,7 @@ Wystarczy, [że wejdziesz na tę stronę](https://majkiit.github.io/polish-ads-f
 * [Zgłoś stronę](https://kadantiscam.netlify.com/#contact "anonimowo") (anonimowo)
 * [Instrukcja instalacji manualnej](https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna "https://github.com/PolishFiltersTeam/KAD/wiki/Instalacja-manualna") (w przypadku problemów z instalacją po przez kliknięcie w link)
 
-> ![NOTE]
+
+> [!NOTE]
 >
 > test
