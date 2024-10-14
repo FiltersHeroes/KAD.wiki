@@ -11,9 +11,11 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin <img src="https://github.
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
-### Zalecana instalacja prosta w AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=24):
+### Zalecana instalacja prosta w aplikacji AdGuard i rozszerzenia zgodnego z MV2 ![](https://avatars.githubusercontent.com/u/8361145?s=24):
 
 W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.
+
+_W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) nasza lista przestała być importowana z bliżej nieznanego powodu (import działał w becie i padł w któreś stabilnej 5 wersji dodatku)._
 
 ---
 
