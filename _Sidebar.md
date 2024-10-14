@@ -1,1 +1,1 @@
-[https://kadantiscam.netlify.app/#blog](https://kadantiscam.netlify.app/#blog)
+[https://kadantiscam.netlify.app/blog](https://kadantiscam.netlify.app/blog)
