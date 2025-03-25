@@ -1,4 +1,4 @@
-KAD to filtry stworzone dla rozszerzenia uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="16"> i AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=16) (jak i ich aplikacji z pominięciem projektu AdGuard Home, jeśli nie użyjemy listy HOSTS) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
+KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) i AdGuard ![logo](https://avatars.githubusercontent.com/u/8361145?s=16) (jak i ich aplikacji z pominięciem projektu AdGuard Home, jeśli nie użyjemy listy HOSTS) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
 
 * bezpłatny dodatek [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
 * bezpłatny dodatek [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
@@ -7,15 +7,20 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin <img src="https://github.
 
 ---
 
-### Zalecana instalacja prosta w uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="24" height="24">:
+### Zalecana instalacja prosta w uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="logo" width="24" height="24">:
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
-### Zalecana instalacja prosta w aplikacji AdGuard i rozszerzenia zgodnego z MV2 ![](https://avatars.githubusercontent.com/u/8361145?s=24):
+### Zalecana instalacja prosta w AdGuard ![logo](https://avatars.githubusercontent.com/u/8361145?s=24):
 
-W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.
 
-_W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) nasza lista przestała być importowana z bliżej nieznanego powodu (import działał w becie i padł w któreś stabilnej 5 wersji dodatku)._
+<ul><dl>
+  <dt>Dodatki MV2, Aplikacje</dt>
+  <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
+
+  <dt>Dodatki MV3</dt>
+  <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) nasza lista przestała być importowana z bliżej nieznanego powodu (import działał w becie i padł w któreś stabilnej 5 wersji dodatku), dodatkowo Google postawiło na swoim i AdGuard wycofał się z wspierania zewnętrznych list dla wersji dystrybuowanej przez Chrome Web Store.</dd>
+</dl></ul>
 
 ---
 
