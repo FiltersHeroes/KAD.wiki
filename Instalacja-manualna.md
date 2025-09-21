@@ -5,14 +5,17 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 [KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
 
+<ul><dl><dt>
+
 Wersja uBlock Origin **Lite** nie jest wspierana, możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
 
+</dt><dd>
+
 > <img width="489" height="242" alt="obraz" src="https://github.com/user-attachments/assets/bcced50a-99dd-4e09-8d0a-bbade944132b" /> |
-> --- |
-> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, niestety nie generuje ona ścisłego blokowania |
+> :--- |
+> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generuje ona ścisłego blokowania |
 
-
-
+</dd></dl></ul>
 
 ---
 
