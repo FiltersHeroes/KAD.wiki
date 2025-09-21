@@ -13,7 +13,7 @@ Wersja uBlock Origin **Lite** nie jest wspierana, możesz we własnym zakresie w
 
 > <img width="489" height="242" alt="obraz" src="https://github.com/user-attachments/assets/bcced50a-99dd-4e09-8d0a-bbade944132b" /> |
 > :--- |
-> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generuje ona ścisłego blokowania |
+> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generuje ona ścisłego blokowania. |
 
 </dd></dl></ul>
 
