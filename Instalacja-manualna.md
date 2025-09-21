@@ -5,6 +5,14 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 [KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
 
+Wersja uBlock Origin **Lite** nie jest wspierana, możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
+
+> <img width="489" height="242" alt="obraz" src="https://github.com/user-attachments/assets/bcced50a-99dd-4e09-8d0a-bbade944132b" /> |
+> --- |
+
+
+
+
 ---
 
 ### Zalecana instalacja prosta w uBlock Origin <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="logo" width="24" height="24">:
