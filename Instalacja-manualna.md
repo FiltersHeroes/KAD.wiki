@@ -7,7 +7,11 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 <ul><dl><dt>
 
-Wersja uBlock Origin **Lite** nie jest wspierana, możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
+Wersja uBlock Origin **Lite** nie jest wspierana (wymaga testów, gdy uruchomią listy własne/niestandardowe).
+
+<details><summary> archiwalne: <summary>
+
+W dość starym uBoL możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
 
 </dt><dd>
 
@@ -16,6 +20,10 @@ Wersja uBlock Origin **Lite** nie jest wspierana, możesz we własnym zakresie w
 > Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generuje ona ścisłego blokowania. |
 
 </dd></dl></ul>
+
+Z nowszych wersji uBoL lista została usunięta z racji zbyt dużych awarii stron jakie projekt StevenBlack kwalifikacje do manualnej korekty po stronie użytkownika.
+
+</details> 
 
 ---
 
@@ -31,7 +39,7 @@ Wersja uBlock Origin **Lite** nie jest wspierana, możesz we własnym zakresie w
   <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
 
   <dt>Dodatki MV3</dt>
-  <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) wymagana jest najnowsza wersja dodatku, która przywraca import niestandardowych list i odblokowała import dużych projektów (na problem z przekroczeniem limitu używanych reguł MV3 nie możemy za dużo poradzić, gdy ktoś nie może zmienić przeglądarki lub przejść na płatną aplikację AdGuard z licencją wieczystą).</dd>
+  <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) wymagana jest najnowsza wersja dodatku, która przywraca import niestandardowych list (tzw. Filtrów) i odblokowała import dużych projektów (na problem z przekroczeniem limitu używanych reguł MV3 nie możemy za dużo poradzić, gdy ktoś nie może zmienić przeglądarki lub przejść na płatną aplikację AdGuard z licencją wieczystą).</dd>
 </dl></ul>
 
 ---
