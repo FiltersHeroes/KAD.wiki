@@ -5,28 +5,25 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 [KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
 
-<ul><dl><dt>
+<ul><li type="none">
 
-Wersja uBlock Origin **Lite** nie jest wspierana (wymaga testów, gdy uruchomią listy własne/niestandardowe).
+uBlock Origin **Lite** nie jest wspierany (wymaga testów, gdy uruchomią listy własne/niestandardowe).
 
+<details>
+<summary> archiwalne: </summary>
 
-<details><summary> archiwalne: </summary>
-
-  W dość starym uBoL możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
+W dość starym uBOL można było we własnym zakresie włączyć dodaną listę StevenBlack HOSTS (z wykluczeniem Safari, gdzie jej nie było lub szybko zniknęła z racji ograniczeń przeglądarki):
 
 > <img width="489" height="242" alt="obraz" src="https://github.com/user-attachments/assets/bcced50a-99dd-4e09-8d0a-bbade944132b" /> |
 > :--- |
-> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generuje ona ścisłego blokowania. |
+> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generowała ona ścisłego blokowania. |
 
+Z nowszych wersji uBOL lista StevenBlack HOSTS została usunięta z racji zbyt częstych awarii stron, które Steven Black kwalifikacje do manualnej korekty po stronie użytkownika (Blokady osobiste Stevena, bez większego sensu do debaty).
 
+Z racji, że listy wbudowane w uBOL nie wspierają aktualizacji, omawiana lista StevenBlack HOSTS nie chroni przed nowymi zagrożeniami, nie ma sensu pozostawać na starej wersji uBOL.
 
-Z nowszych wersji uBoL lista StevenBlack została usunięta z racji zbyt dużych awarii stron jakie projekt StevenBlack kwalifikacje do manualnej korekty po stronie użytkownika.
-
-</details> 
-
-
-</dt><dd>
-</dd></dl></ul>
+</details>
+</ul>
 
 ---
 
@@ -37,13 +34,15 @@ Z nowszych wersji uBoL lista StevenBlack została usunięta z racji zbyt dużych
 ### Zalecana instalacja prosta w AdGuard ![logo](https://avatars.githubusercontent.com/u/8361145?s=24):
 
 
-<ul><dl>
+<ul><li type="none"><dl>
   <dt>Dodatki MV2, Aplikacje</dt>
   <dd>W oprogramowaniu AdGuard lista filtrów jest do znalezienia w ustawieniach w sekcji “Filtry” ➡️ “Regionalne”.</dd>
 
   <dt>Dodatki MV3</dt>
   <dd>W przypadku rozszerzenia MV3 dla Chrome (w przyszłości być może też Edge i Opery) wymagana jest najnowsza wersja dodatku, która przywraca import niestandardowych list (tzw. Filtrów) i odblokowała import dużych projektów (na problem z przekroczeniem limitu używanych reguł MV3 nie możemy za dużo poradzić, gdy ktoś nie może zmienić przeglądarki lub przejść na płatną aplikację AdGuard z licencją wieczystą).</dd>
-</dl></ul>
+</dl>
+</li>
+</ul>
 
 ---
 
@@ -90,6 +89,6 @@ _Starsza i sprawdzona metoda:_
 
 </dd></dl>
 
-Gotowe. 
+Gotowe.
 
 Kiedy AdGuard ![](https://avatars.githubusercontent.com/u/8361145?s=16) lub uBo <img src="https://github.com/gorhill/uBlock/raw/master/src/img/icon_64.png" alt="" width="16" height="16"> wykryją dopasowanie z filtrami KAD (np. niebezpieczną stronę), to zostanie ona zablokowana.
