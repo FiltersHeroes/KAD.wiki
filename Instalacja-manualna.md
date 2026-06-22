@@ -9,21 +9,24 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 Wersja uBlock Origin **Lite** nie jest wspierana (wymaga testów, gdy uruchomią listy własne/niestandardowe).
 
+
 <details><summary> archiwalne: </summary>
 
-W dość starym uBoL możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
-
-</dt><dd>
+  W dość starym uBoL możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
 
 > <img width="489" height="242" alt="obraz" src="https://github.com/user-attachments/assets/bcced50a-99dd-4e09-8d0a-bbade944132b" /> |
 > :--- |
 > Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generuje ona ścisłego blokowania. |
 
-</dd></dl></ul>
 
-Z nowszych wersji uBoL lista została usunięta z racji zbyt dużych awarii stron jakie projekt StevenBlack kwalifikacje do manualnej korekty po stronie użytkownika.
+
+Z nowszych wersji uBoL lista StevenBlack została usunięta z racji zbyt dużych awarii stron jakie projekt StevenBlack kwalifikacje do manualnej korekty po stronie użytkownika.
 
 </details> 
+
+
+</dt><dd>
+</dd></dl></ul>
 
 ---
 
