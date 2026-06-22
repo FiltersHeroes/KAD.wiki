@@ -9,7 +9,7 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 Wersja uBlock Origin **Lite** nie jest wspierana (wymaga testów, gdy uruchomią listy własne/niestandardowe).
 
-<details><summary> archiwalne: <summary>
+<details><summary> archiwalne: </summary>
 
 W dość starym uBoL możesz we własnym zakresie włączyć dodaną listę StevenBlack (z wykluczeniem Safari):
 
