@@ -1,1 +1,1 @@
-© 2025 Filters Heroes
+© 2026 Filters Heroes
