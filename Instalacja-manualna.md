@@ -9,23 +9,9 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 uBlock Origin **Lite** nie jest wspierany:
  - obecnie brak mechanizmu ścisłej blokady (może pojawić się w przyszłości) dla list zdalnych (własnych/niestandardowych), 
-   - w Chromium generuje to blokadę `ERR_BLOCKED_BY_CLIENT`,
+   - w Chromium generuje to blokadę `ERR_BLOCKED_BY_CLIENT` z planszy przeglądarki,
     - w Firefox nie zachodzi proces blokady z planszą przeglądarki.
 
-<details>
-<summary> archiwalne: </summary>
-
-W dość starym uBOL można było we własnym zakresie włączyć dodaną listę StevenBlack HOSTS (z wykluczeniem Safari, gdzie jej nie było lub szybko zniknęła z racji ograniczeń przeglądarki):
-
-> <img width="489" height="242" alt="obraz" src="https://github.com/user-attachments/assets/bcced50a-99dd-4e09-8d0a-bbade944132b" /> |
-> :--- |
-> Częściowa ochrona w uBOL przy pomocy listy w formacie HOSTS, <br>niestety nie generowała ona ścisłego blokowania. |
-
-Z nowszych wersji uBOL lista StevenBlack HOSTS została usunięta z racji zbyt częstych awarii stron, które Steven Black kwalifikacje do manualnej korekty po stronie użytkownika (Blokady osobiste Stevena, bez większego sensu do debaty).
-
-Z racji, że listy wbudowane w uBOL nie wspierają aktualizacji, omawiana lista StevenBlack HOSTS nie chroni przed nowymi zagrożeniami, nie ma sensu pozostawać na starej wersji uBOL.
-
-</details>
 </ul>
 
 ---
