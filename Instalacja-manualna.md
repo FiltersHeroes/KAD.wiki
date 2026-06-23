@@ -10,7 +10,8 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 uBlock Origin **Lite** nie jest wspierany:
  - obecnie brak mechanizmu ścisłej blokady (może pojawić się w przyszłości) dla list zdalnych (własnych/niestandardowych), 
    - w Chromium generuje to blokadę `ERR_BLOCKED_BY_CLIENT` z planszy przeglądarki,
-    - w Firefox nie zachodzi proces blokady z planszą przeglądarki.
+   - w Firefox nie zachodzi proces blokady z planszą przeglądarki (do momentu ogarnięcia `webbundle`/`webtransport` w konwerterze dla $all do reguł DNR - wtedy ociągniemy Czarny/Biały ekran śmierci strony).
+     - wydaje się, że niekoniecznie dodanie strony do trybu niefiltrowanego pozwoli ją otworzyć.
 
 </ul>
 
