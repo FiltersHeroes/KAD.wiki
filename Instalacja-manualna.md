@@ -7,7 +7,10 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 
 <ul><li type="none">
 
-uBlock Origin **Lite** nie jest wspierany (wymaga testów, gdy uruchomią listy własne/niestandardowe).
+uBlock Origin **Lite** nie jest wspierany:
+ - obecnie brak mechanizmu ścisłej blokady (może pojawić się w przyszłości) dla list zdalnych (własnych/niestandardowych), 
+   - w Chromium generuje to blokadę `ERR_BLOCKED_BY_CLIENT`,
+    - w Firefox nie zachodzi proces blokady z planszą przeglądarki.
 
 <details>
 <summary> archiwalne: </summary>
