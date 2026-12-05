@@ -20,6 +20,13 @@ uBlock Origin **Lite** nie w pełni jest wspierany  - obecnie brak mechanizmu ś
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
+_Alternatywna metoda:_
+
+* Dla uBo 1.42.0+ (lub 1.36.0+) wystarczy na linku prostej instalacji z “wiki” kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać “uBlock Origin” ➡️ “Subskrybuj listę filtrów”, i w nowym oknie zatwierdzić subskrybuje.
+
+* Na dedykowanej stronie KAD-a można zrobić podobnie gdy mamy uBo 1.36.0+ (lub 1.42.0+).
+
+
 ### Zalecana instalacja prosta w AdGuard <img src="https://cdn.adguardcdn.com/website/adguard.com/media-kits/logos/logo_adguard_shield.png?nc=1" width="24" height="24">:
 
 
