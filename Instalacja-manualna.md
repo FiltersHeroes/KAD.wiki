@@ -1,7 +1,7 @@
-KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) i AdGuard ![logo](https://avatars.githubusercontent.com/u/8361145?s=16) (jak i ich aplikacji z pominięciem projektu AdGuard Home, jeśli nie użyjemy listy HOSTS) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
+KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) i AdGuard <img src="https://cdn.adguardcdn.com/website/adguard.com/media-kits/logos/logo_adguard_shield.png?nc=1" width="16" height="16"> (jak i ich aplikacji z pominięciem projektu AdGuard Home, jeśli nie użyjemy listy HOSTS) i nie będą działać poprawnie, jeśli nie masz żadnego z nich. 
 
-* bezpłatny dodatek [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
-* bezpłatny dodatek [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
+* bezpłatny dodatek ![logo](https://github.com/gorhill/uBlock/raw/master/src/img/icon_16.png) [uBlock Origin](//github.com/gorhill/uBlock#installation "https://github.com/gorhill/uBlock#installation"),
+* bezpłatny dodatek <img src="https://cdn.adguardcdn.com/website/adguard.com/media-kits/logos/logo_adguard_shield.png?nc=1" width="16" height="16"> [AdGuard](https://adguard.com/pl/adguard-browser-extension/overview.html "https://adguard.com/pl/adguard-browser-extension/overview.html").
 
 [KAD - Przekręty Subscribe]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty "https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/FiltersHeroes/KAD/master/KAD.txt&title=KAD%20-%20Przekręty"
 
@@ -10,7 +10,7 @@ KAD to filtry stworzone dla rozszerzenia uBlock Origin ![logo](https://github.co
 uBlock Origin **Lite** nie w pełni jest wspierany  - obecnie brak mechanizmu ścisłej blokady (może pojawić się w przyszłości) dla list zdalnych (własnych/niestandardowych):
    - w Chromium generuje to blokadę `ERR_BLOCKED_BY_CLIENT` z planszy przeglądarki,
    - w Firefox nie zachodzi proces blokady z planszą przeglądarki, a Czarny/Biały Ekran Śmierci strony (od wersji 2026.625.1633).
-     - ekran śmierci nie pozwala na łatwie przejście do trybu niefiltrowanego, by strona się otwarła.
+     - ekran śmierci nie pozwala na łatwe przejście do trybu niefiltrowanego, by strona się otwarła.
 
 </ul>
 
@@ -20,7 +20,7 @@ uBlock Origin **Lite** nie w pełni jest wspierany  - obecnie brak mechanizmu ś
 
 [kliknij tutaj][KAD - Przekręty Subscribe], aby zasubskrybować filtry KAD.
 
-### Zalecana instalacja prosta w AdGuard ![logo](https://avatars.githubusercontent.com/u/8361145?s=24):
+### Zalecana instalacja prosta w AdGuard <img src="https://cdn.adguardcdn.com/website/adguard.com/media-kits/logos/logo_adguard_shield.png?nc=1" width="24" height="24">:
 
 
 <ul><li type="none"><dl>
@@ -39,15 +39,7 @@ uBlock Origin **Lite** nie w pełni jest wspierany  - obecnie brak mechanizmu ś
 
 
 
-Jeśli z jakiegoś powodu przycisk na stronie KAD-a lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
-
-_Nowa metoda:_
-
-* Dla uBo 1.42.0+ wystarczy na linku prostej instalacji z “wiki” kliknąć prawym przyciskiem myszki i z listy rozwijalnej (menu kontekstowego) wybrać “uBlock Origin” ➡️ “Subskrybuj listę filtrów”, i w nowym oknie zatwierdzić subskrybuje.
-
-* Na dedykowanej stronie KAD-a można zrobić podobnie gdy mamy uBo 1.36.0+ lub nowszy.
-
-_Starsza i sprawdzona metoda:_
+Jeśli z jakiegoś powodu przycisk na stronie KAD-a (nawet spod PPM) lub tej wiki nie działa, wykonaj instalację manualną według poniższych instrukcji:
 
 <dl><dt>W przypadku starszych wersji (lub gdy zawiedzie metoda z menu kontekstowym) sprawdzi się następujące rozwiązanie:</dt><dd> 
 
